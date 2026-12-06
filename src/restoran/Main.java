@@ -59,6 +59,7 @@ public class Main {
         restoran.dodajStavkuUMeni(new Jelo(2, "Grilovano povrce", 620.0, true, 320, true));
         restoran.dodajStavkuUMeni(new Pice(3, "Limunada", 240.0, true, 0.33, false));
         restoran.dodajStavkuUMeni(new Pice(4, "Domace crno vino", 390.0, true, 0.20, true));
+        restoran.dodajStavkuUMeni(new Jelo(5, "Palacinke sa kremom", 350.0, true, 250, true));
     }
 
     private static void ispisiGlavniMeni(String naziv) {
